@@ -73,6 +73,7 @@ python scripts/can_tool.py --interface pcan --channel PCAN_USBBUS1 --listen --fo
 | pcan | PCAN_USBBUS1 | PEAK USB-CAN 适配器 |
 | kvaser | 0 | Kvaser USB-CAN |
 | slcan | COM3 / /dev/ttyACM0 | CANable 等串口 CAN |
+| cansub | 1f72d84a-usb.local@1 | CSS Electronics CANsub（USB/以太网），需 pip install python-can-cansub |
 | socketcan | can0 | Linux SocketCAN |
 | virtual | test | 虚拟总线（测试用） |
 

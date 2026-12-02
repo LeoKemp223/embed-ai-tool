@@ -14,7 +14,7 @@ description: 当需要调试 CAN 总线通信时使用，支持通过 USB-CAN �
 
 ## 必要输入
 
-- CAN 接口类型（pcan、kvaser、slcan、socketcan、virtual 等）。
+- CAN 接口类型（pcan、kvaser、slcan、socketcan、cansub、virtual 等）。
 - 通道名（取决于接口类型，如 PCAN_USBBUS1、COM3、can0）。
 - 波特率（默认 500000）。
 

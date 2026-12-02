@@ -39,7 +39,7 @@ except ImportError:
     CAN_VERSION = None
 
 KNOWN_INTERFACES = ["pcan", "kvaser", "slcan", "socketcan", "virtual",
-                     "ixxat", "vector", "canalystii", "systec", "usb2can"]
+                     "ixxat", "vector", "canalystii", "systec", "usb2can", "cansub"]
 
 
 @dataclass
